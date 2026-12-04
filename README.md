@@ -14,17 +14,13 @@ Open [the demo from this repo](https://pmcf-percona.github.io/tree-test/) and cl
 
 To try it on your own computer, download the repository and double-click `index.html`. It opens in your browser in **test mode**.
 
-## What it looks like
+![A task screen inside "backup", listing create, list, verify and delete](docs/screenshots/demo-task.webp)
 
-Participants see plain lists and buttons, nothing else. Here are a few screens from the demo.
+![A single-choice question asking which best describes your role](docs/screenshots/demo-role.webp)
 
-| Before the tasks: a single-choice question | A multiple-choice question |
-|---|---|
-| ![Single-choice question asking which best describes your role](docs/screenshots/question-single.png) | ![Multiple-choice question asking which backup tools you have used](docs/screenshots/question-multi.png) |
+![A free-text question asking which task was hardest](docs/screenshots/demo-feedback.webp)
 
-| A task, one level into the tree | After the tasks: a 1-to-5 scale |
-|---|---|
-| ![A task screen showing the sub-commands of "backup" with a breadcrumb and a back link](docs/screenshots/task-inside-branch.webp) | ![A scale question from 1 to 5 asking how easy it was to find things](docs/screenshots/question-scale.png) |
+![A 1-to-5 scale asking how easy it was to find things](docs/screenshots/demo-ease.webp)
 
 ## What you get
 
